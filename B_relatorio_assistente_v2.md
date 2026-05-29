@@ -46,8 +46,15 @@ As melhorias prioritárias seriam criar uma entrada única com explicação obje
 
 Indicadores úteis incluem taxa de sucesso da busca, tempo médio para localizar processo, percentual de buscas sem resultado, volume de chamados ao suporte por tipo de problema, disponibilidade do serviço, conformidade com critérios de acessibilidade, incidentes de privacidade, tempo de correção de erro cadastral e satisfação do usuário. Esses indicadores permitiriam transformar o mapa de atores em instrumento de gestão, e não apenas em descrição institucional.
 
+## Incorporação normativa da auditoria v1
+
+Em atendimento à auditoria v1, a versão v2 passa a conectar expressamente a jornada de consulta processual pública no e-Proc/JMU a marcos normativos concretos. A publicidade dos atos processuais deve ser compreendida à luz do art. 5º, LX, da Constituição Federal, segundo o qual a lei só pode restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem. No plano infraconstitucional, o art. 189 do Código de Processo Civil estabelece hipóteses de segredo de justiça, indicando que a publicidade processual não é absoluta e deve ser modulada quando houver interesse público, proteção à intimidade ou dados sensíveis envolvidos.
+
+A consulta processual pela internet também se relaciona diretamente com a Resolução CNJ nº 121/2010, que disciplina a divulgação de dados processuais eletrônicos na rede mundial de computadores e assegura o acesso a dados básicos dos processos judiciais pela internet. Essa norma ajuda a delimitar o que pode ser disponibilizado de forma pública e o que deve exigir cautela, autenticação ou restrição de acesso.
+
+A Lei nº 12.527/2011, Lei de Acesso à Informação, reforça o dever de transparência ativa e passiva da Administração Pública, mas deve ser aplicada em conjunto com a Lei nº 13.709/2018, Lei Geral de Proteção de Dados Pessoais, que impõe princípios como finalidade, necessidade, adequação, segurança e prevenção no tratamento de dados pessoais. Assim, o serviço de consulta processual pública deve equilibrar transparência, publicidade dos atos processuais, proteção de dados pessoais, sigilo legal, segurança da informação e linguagem cidadã.
+
+
 ## Síntese final
 
 A consulta processual pública no e-Proc/JMU é um serviço relevante de governo digital, mas sua efetividade depende da articulação entre atores jurídicos, administrativos, técnicos, regulatórios e usuários externos. A versão aprimorada do mapa mostra que o problema não é apenas disponibilizar uma busca online: é garantir uma jornada compreensível, segura, acessível, auditável e coerente entre canais. O serviço deve equilibrar publicidade processual, proteção de dados, segurança operacional e linguagem cidadã, com responsabilidades claras e métricas capazes de orientar melhoria contínua.
-
-

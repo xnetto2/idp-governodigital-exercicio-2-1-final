@@ -4,7 +4,21 @@
 
 Este mapa trata da consulta processual pública relacionada ao e-Proc/JMU como uma jornada de acesso à informação judicial. O foco é o usuário externo que busca localizar, compreender e acompanhar dados públicos de processos da Justiça Militar da União. Entram no mapa apenas atores que influenciam a publicação, interpretação, proteção, correção, sustentação ou atendimento relacionado à informação consultável.
 
-## 2. Atores principais
+## 2. Decisões incorporadas a partir do grill-me
+
+O mapa de atores abaixo não foi elaborado apenas como uma lista estática. Ele incorpora decisões tomadas durante o processo de grill-me, especialmente a partir das perguntas críticas sobre escopo, fronteiras do serviço, atores sub-representados, riscos de proteção de dados e relação entre transparência e sigilo processual.
+
+**Decisão 1 — Delimitação do serviço.** A partir da Rodada 1 do grill-me, decidiu-se restringir o mapa à consulta processual pública no e-Proc/JMU por usuário externo, evitando tratar genericamente de todos os serviços digitais da Justiça Militar da União. Por isso, os atores foram selecionados conforme sua participação nessa jornada específica de acesso à informação judicial.
+
+**Decisão 2 — Separação entre perfis de usuários.** A partir das rodadas que questionaram a heterogeneidade dos usuários, o mapa passou a diferenciar cidadão leigo, parte processual, advogado, defensor público e pesquisador/jornalista. Essa decisão evita tratar todos os usuários como se tivessem a mesma capacidade de compreender linguagem jurídica, movimentações processuais e limitações de sigilo.
+
+**Decisão 3 — Inclusão da governança de dados e da LGPD.** A partir das rodadas sobre privacidade e proteção de dados, decidiu-se incluir explicitamente atores ligados à governança de dados, segurança da informação, LGPD e controle de publicidade processual. Essa inclusão decorre da tensão entre transparência pública e proteção de dados pessoais em sistemas de consulta processual.
+
+**Decisão 4 — Tratamento do e-Proc/JMU como infraestrutura sociotécnica.** A partir das críticas do grill-me, o e-Proc/JMU não foi tratado apenas como ferramenta tecnológica neutra. O mapa passou a representá-lo como infraestrutura que depende de alimentação correta por servidores, parametrização por equipes de TI, decisões judiciais, manifestações processuais e regras institucionais de publicidade e sigilo.
+
+**Decisão 5 — Inclusão de suporte, ouvidoria e acessibilidade.** A partir das rodadas sobre fricções da jornada, decidiu-se incluir canais de suporte, ouvidoria, acessibilidade e linguagem cidadã como atores ou funções relevantes. Essa decisão decorre do reconhecimento de que a simples disponibilização de dados processuais não garante compreensão efetiva pelo cidadão.
+
+## 3. Atores principais
 
 | Ator | Responsabilidades principais | Pontos de contato | Riscos associados | Oportunidades de melhoria |
 |---|---|---|---|---|
@@ -21,7 +35,7 @@ Este mapa trata da consulta processual pública relacionada ao e-Proc/JMU como u
 | CNJ, corregedorias, ouvidorias, órgãos de controle e ANPD | Definir padrões, fiscalizar, receber manifestações, orientar proteção de direitos e induzir melhoria institucional | Normas, inspeções, manifestações, relatórios, canais de reclamação | Confusão de papéis, baixa efetividade de recomendações, falta de retorno ao usuário | Separar controle normativo, correcional, privacidade, atendimento e controle social |
 | Balcão Virtual, suporte e ouvidoria | Recuperar a jornada quando o autosserviço falha, orientar usuários e encaminhar problemas | Balcão Virtual, e-mail/telefone de suporte, formulários e canais institucionais | Respostas fragmentadas, encaminhamento incorreto, aumento de demanda por falhas da interface | Roteiros de atendimento, categorização de chamados e mensagens de próximo passo |
 
-## 3. Relações explícitas entre os atores
+## 4. Relações explícitas entre os atores
 
 1. Cidadão e JMU/STM: o cidadão demanda informação pública compreensível, atualizada e acessível; JMU/STM devem organizar canais digitais, preservar sigilo legal e garantir confiabilidade da consulta.
 2. Cidadão e canais de suporte: quando a busca não resolve a necessidade, Balcão Virtual, suporte e ouvidoria devem orientar o próximo passo, sem obrigar o usuário a conhecer a estrutura interna da Justiça Militar.
@@ -32,11 +46,11 @@ Este mapa trata da consulta processual pública relacionada ao e-Proc/JMU como u
 7. Controle, JMU/STM e usuário: CNJ, corregedorias, ouvidorias, órgãos de controle e ANPD não operam necessariamente a consulta, mas influenciam padrões, fiscalização, privacidade, atendimento e possibilidade de reclamação.
 8. Usuários vulneráveis e governança de dados: vítimas, testemunhas, familiares e partes em situação sensível exigem atenção especial, pois a publicidade processual pode gerar danos de privacidade, segurança ou reputação.
 
-## 4. Pontos de contato do serviço
+## 5. Pontos de contato do serviço
 
 Os principais pontos de contato são a Consulta Judicial Unificada da JMU, o e-Proc de primeira e segunda instância, o portal institucional do STM/JMU, as páginas de sistemas, o Balcão Virtual, o plantão judiciário, canais de suporte, ouvidoria e atendimento das unidades judiciárias. O ponto de contato ideal deveria orientar o usuário pelo problema: localizar processo, entender resultado, corrigir erro, resolver falha técnica, esclarecer restrição de acesso ou registrar reclamação.
 
-## 5. Riscos e fricções principais
+## 6. Riscos e fricções principais
 
 - Fragmentação de canais: o usuário pode não saber se deve acessar consulta unificada, e-Proc, portal institucional ou suporte.
 - Linguagem jurídica opaca: termos como classe, movimentação, distribuição, órgão julgador e trânsito em julgado podem ser incompreensíveis para leigos.
@@ -46,7 +60,7 @@ Os principais pontos de contato são a Consulta Judicial Unificada da JMU, o e-P
 - Coleta massiva: scraping abusivo pode ampliar riscos de perfilamento, indexação externa e reidentificação.
 - Responsabilidade difusa: sem matriz de responsabilidades, o usuário não sabe quem corrige erro cadastral, problema técnico, restrição indevida ou falha de atendimento.
 
-## 6. Oportunidades de melhoria
+## 7. Oportunidades de melhoria
 
 1. Criar uma entrada única de orientação para explicar canais, instâncias, hipóteses de não localização e contatos adequados.
 2. Melhorar mensagens de erro e resultados vazios, indicando próximos passos sem revelar informação sigilosa.
@@ -57,7 +71,7 @@ Os principais pontos de contato são a Consulta Judicial Unificada da JMU, o e-P
 7. Separar papéis de CNJ, corregedoria, ouvidoria, ANPD e órgãos de controle para evitar confusão institucional.
 8. Criar indicadores de qualidade: taxa de sucesso da busca, tempo médio de localização, disponibilidade, chamados por tipo, incidentes de privacidade, conformidade de acessibilidade e satisfação do usuário.
 
-## 7. Síntese
+## 8. Síntese
 
 O mapa final mostra que a consulta processual pública no e-Proc/JMU depende de uma rede de atores, não apenas de um sistema de busca. O cidadão está no centro da jornada, mas a qualidade do serviço depende da coordenação entre JMU/STM, unidades judiciárias, servidores, magistrados, agentes processuais, sistemas, TI, LGPD, controle e canais de suporte. A melhoria mais importante é tratar a consulta pública como serviço integrado: informação correta, linguagem clara, proteção de dados, disponibilidade, acessibilidade e suporte precisam funcionar juntos.
 
